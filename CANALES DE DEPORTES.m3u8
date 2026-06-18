@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1, Canal 5
+https://ag9wzq.fubo18.com:443/canal5/mono.m3u8?token=06df92d3c8cbaed17f405a4064f47101bf60a1ae-89-1781784597-1781766597
+#EXTINF: -2, SKY
+https://wp9xqedt.fubo18.com:443/sky_sports_laliga/mono.m3u8?token=0cadc462570259ab00fda69355a1a82909b9b436-ca-1781784744-1781766744
+#EXTINF: -3, TUDN
+https://ag9wzq.fubo18.com:443/tudn_mx/mono.m3u8?token=6cb0cb1e45c09162273f46dd5714d393cf06b7a0-bc-1781784947-1781766947
+#EXTINF: -4, TELEMUNDO
+https://dglvz29s.fubo18.com:443/telemundo/mono.m3u8?token=aa0457766a09a0d31e25b98e646bb407bcb47ad5-d2-1781785126-1781767126
+#EXTINF: -5, DSPORTS
+https://bgvnzw5k.fubo18.com:443/dsports/mono.m3u8?token=76669582d1505001b90fe45f231904356e409f06-cc-1781785252-178176725
+#EXTINF: -6, DSPORTS2
+https://wp9xqedt.fubo18.com:443/dsports2/mono.m3u8?token=fdff190e0e729caf628123915d5402493a3f7415-ea-1781785365-1781767365
+#EXTINF: -7, DSPORTPLUS
+https://a2vlca.fubo18.com:443/dsportsplus/mono.m3u8?token=59e25ae5f8b1897f1c390a892c98b65e8698c391-51-1781785429-1781767429
